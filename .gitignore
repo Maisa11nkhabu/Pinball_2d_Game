@@ -3,6 +3,13 @@ target/
 __pycache__/
 docx_render_out/
 pdf_pages/
+*_Report.docx
+*_Report.pdf
+REPORT.md
+*.png
+capture_screen.ps1
+window_capture.ps1
+build_report_docx.py
 *.pyc
 *.log
 *.tmp
