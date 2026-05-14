@@ -1,0 +1,10 @@
+.idea/
+target/
+__pycache__/
+docx_render_out/
+pdf_pages/
+*.pyc
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
